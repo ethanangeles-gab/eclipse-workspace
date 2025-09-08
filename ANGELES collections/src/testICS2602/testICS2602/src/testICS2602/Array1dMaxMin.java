@@ -1,0 +1,32 @@
+package testICS2602;
+import java.util.*;
+public class Array1dMaxMin 
+{
+    public static void main(String[] args) 
+    {
+        Scanner in = new Scanner(System.in);
+        Random rand = new Random();
+        int size,max,min,i;
+        System.out.print("How many random numbers to generate? ");
+        size=in.nextInt();
+        int[] num = new int[size];
+        //load the array num
+        for(i=0; i<size; i++)
+            num[i]=1+rand.nextInt(100);
+        //display num
+        System.out.println("Array num: "+Arrays.toString(num));  
+        //find max and min
+        max=num[0];
+        min=num[0];
+        for(i=1; i<size; i++)
+        {
+            if(max<num[i])
+              max=num[i];
+            if(min>num[i])
+                min=num[i];
+        }
+        System.out.println("max is "+max);
+        System.out.println("min is "+min);
+        System.out.println();
+    }
+}
